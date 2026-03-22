@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Green-Gully Map</title>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#d8f3dc;
+}
+
+header{
+
+background:#1b4332;
+color:white;
+padding:15px;
+text-align:center;
+font-size:24px;
+}
+
+
+#map{
+height:90vh;
+}
+
+.legend{
+position:absolute;
+bottom:20px;
+left:20px;
+background:white;
+padding:10px;
+border-radius:5px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+Green-Gully: Mapping Tamil Nadu's Cool Streets
+<center>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSdtPIcHQf6B6AwT6Em4ciOQ-ZFPaWgdDM-qdsn2MqOqo4mWow/viewform?usp=header" target="_blank">
+<button style="padding:10px;font-size:16px;">
+Report Heat Level
+</button>
+</a>
+</center>
+</header>
+
+<div id="map"></div>
+
+<div class="legend">
+<b>Legend</b><br>
+🔴 Hot Spot<br>
+🟢 Tree Planted
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
